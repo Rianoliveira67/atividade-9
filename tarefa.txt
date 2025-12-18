@@ -1,0 +1,21 @@
+exercicio  1 :
+Crie uma pasta no computador para organizar todos os arquivos da atividade; 
+
+Dentro dessa pasta, crie um arquivo chamado index.html e monte a estrutura básica de um documento HTML (<!DOCTYPE html>, <html>, <head>, <body>);-ok
+
+No <body> do arquivo index.html, adicione links para cada exercício da atividade utilizando a tag <a>. Esses links serão responsáveis por abrir os arquivos individuais onde cada exercício será testado;-ok
+
+Para o Exercício 1, crie um arquivo chamado exercicio1.html, monte a estrutura básica do HTML e, dentro do <body>, crie dois inputs (um para nome e outro para idade) e um botão com o texto “OK”;-ok
+
+Ainda para o Exercício 1, crie um arquivo chamado exercicio1.js. Nesse arquivo, escreva a função JavaScript que será chamada ao clicar no botão. A função deve exibir uma mensagem de boas-vindas utilizando alert();-ok
+
+No arquivo exercicio1.html, adicione a tag <script> com o atributo src, apontando para o arquivo exercicio1.js, garantindo que o JavaScript seja carregado corretamente.-ok
+
+
+
+exercício 2 :
+Para o Exercício 2, crie um arquivo chamado exercicio2.html e monte a estrutura básica do HTML, organizando os elementos para simular o layout de uma minicalculadora, utilizando inputs e botões;-ok
+
+Crie também o arquivo exercicio2.js e associe cada botão a uma função JavaScript simples que exiba, por meio de alert(), qual operação foi clicada (por exemplo: soma, subtração, multiplicação ou divisão);-ok
+
+No arquivo exercicio2.html, adicione a tag <script src="exercicio2.js"></script> antes do fechamento da tag </body>.-ok
